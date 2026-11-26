@@ -1,0 +1,78 @@
+* {
+  font-family: "Rum Raisin", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h3 {
+  font-size: 30px;
+  color: #dec6bd;
+  line-height: 30px;
+}
+
+h1 {
+  font-size: 200px;
+  color: #dec6bd;
+  line-height: 180px;
+}
+
+.navbar {
+  background: rgba(8, 15, 25, 0.75);
+}
+
+#hero {
+  padding: 200px 0px;
+  height: 100vh;
+  background-image: url(img/halloween2-bg1.jpg);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  color: #ffffff;
+}
+
+.hero-title {
+  display: inline-block;
+  border-top: 1px solid #fff;
+  border-bottom: 1px solid #fff;
+}
+
+.herobtn {
+  font-size: 32px;
+  color: #ffffff;
+  letter-spacing: 5px;
+  background-color: #e65632;
+  margin-top: 50px;
+  padding: 5px 40px;
+}
+#header a:hover {
+  color: #d7431e;
+}
+#header .navbar-collapse {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+#header .left-menu,
+.right-menu {
+  display: flex;
+  flex-direction: row;
+  gap: 25px;
+  width: 40%;
+}
+
+#header .left-menu {
+  justify-content: flex-start;
+}
+
+#header .right-menu {
+  justify-content: flex-end;
+}
+
+#header .logo-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
